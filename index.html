@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0f0f10" />
+    <meta
+      name="description"
+      content="Aplicatie premium pentru gestionarea locatiilor, aparatelor si produselor pentru automate."
+    />
+    <title>Management inteligent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/jpeg" href="./assets/images/hot-coffee.jpg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/mobile.css" />
+  </head>
+  <body>
+    <div class="app-shell" id="appShell">
+      <header class="topbar" aria-label="Bara superioara">
+        <div class="topbar-brand">
+          <button
+            type="button"
+            class="icon-button topbar-brand-button"
+            aria-label="Identitate aplicatie"
+            title="Management inteligent"
+          >
+            <img
+              class="topbar-brand-logo"
+              src="./assets/images/hot-coffee.jpg"
+              alt="Logo Management inteligent"
+              loading="eager"
+            />
+          </button>
+          <div class="brand-block">
+            <p class="eyebrow">Aparate si locatii</p>
+            <h1>Management inteligent</h1>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button
+            type="button"
+            class="icon-button"
+            id="themeToggle"
+            aria-label="Comuta tema"
+            title="Comuta tema"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">dark_mode</span>
+          </button>
+          <button
+            type="button"
+            class="icon-button"
+            id="quickExport"
+            aria-label="Exporta datele"
+            title="Exporta datele"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">upload</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="app-main" id="appMain" tabindex="-1" aria-live="polite">
+        <section class="view-shell" id="viewRoot"></section>
+      </main>
+
+      <button
+        type="button"
+        class="floating-action-button"
+        id="fabButton"
+        aria-label="Actiune rapida"
+      >
+        <span aria-hidden="true">+</span>
+      </button>
+
+      <nav class="bottom-nav" aria-label="Navigare principala">
+        <button type="button" class="nav-item is-active" data-route="dashboard">
+          <span class="nav-icon material-symbols-outlined" aria-hidden="true">dashboard</span>
+          <span>Dashboard</span>
+        </button>
+        <button type="button" class="nav-item" data-route="locations">
+          <span class="nav-icon material-symbols-outlined" aria-hidden="true">location_on</span>
+          <span>Locatii</span>
+        </button>
+        <button type="button" class="nav-item" data-route="settings">
+          <span class="nav-icon material-symbols-outlined" aria-hidden="true">settings</span>
+          <span>Setari</span>
+        </button>
+      </nav>
+    </div>
+
+    <div id="modalRoot" class="modal-root" aria-live="assertive"></div>
+    <div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+    <div class="gallery-viewer" id="galleryViewer" aria-hidden="true">
+      <div class="gallery-backdrop" data-gallery-close="true"></div>
+      <div class="gallery-dialog" role="dialog" aria-modal="true" aria-label="Vizualizare imagine">
+        <div class="gallery-toolbar">
+          <button type="button" class="icon-button" data-gallery-action="zoomOut" aria-label="Micsoreaza">
+            <span class="material-symbols-outlined" aria-hidden="true">remove</span>
+          </button>
+          <button type="button" class="icon-button" data-gallery-action="zoomIn" aria-label="Mareste">
+            <span class="material-symbols-outlined" aria-hidden="true">add</span>
+          </button>
+          <button type="button" class="icon-button" data-gallery-action="rotate" aria-label="Roteste">
+            <span class="material-symbols-outlined" aria-hidden="true">rotate_90_degrees_ccw</span>
+          </button>
+          <button type="button" class="icon-button" data-gallery-close="true" aria-label="Inchide">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="gallery-stage" id="galleryStage">
+          <img id="galleryImage" alt="Imagine selectata" />
+        </div>
+      </div>
+    </div>
+
+    <input id="importInput" type="file" accept="application/json" hidden />
+
+    <script defer src="./js/app.bundle.js"></script>
+  </body>
+</html>

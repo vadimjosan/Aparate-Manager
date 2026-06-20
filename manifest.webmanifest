@@ -1,0 +1,24 @@
+{
+  "name": "Management inteligent",
+  "short_name": "Management",
+  "description": "Aplicatie premium pentru gestionarea locatiilor, automatelor si produselor.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0f10",
+  "theme_color": "#0f0f10",
+  "lang": "ro",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
